@@ -1,0 +1,47 @@
+name: 申请加入
+description: 使用本人 GitHub 账号选择希望参与的岗位。申请公开可见。
+title: 申请加入
+body:
+- type: markdown
+  attributes:
+    value: '**本页公开可见。** 以发起本条 Issue 的 GitHub 账号为准。请保留默认标题，只选择岗位。不要填写联系方式、真实姓名、密码或项目内容。'
+- type: dropdown
+  id: role
+  attributes:
+    label: 申请岗位
+    options:
+    - 主设计师与系统策划
+    - 开放世界与关卡设计
+    - 任务设计
+    - 战斗设计
+    - UX 与 UI 设计
+    - 技术总监与引擎程序
+    - 玩法程序
+    - 开放世界与流送程序
+    - 图形与性能程序
+    - 工具程序
+    - AI 程序
+    - 美术总监
+    - 概念设计与原画
+    - 场景与关卡美术
+    - 角色与道具建模
+    - 技术美术 TA
+    - 灯光与特效
+    - 动画指导、角色动画与绑定
+    - 过场导演与分镜
+    - 叙事总监与编剧
+    - 环境叙事设计
+    - 音频总监、作曲、音效与整合
+    - 功能 QA
+    - 场景与探索 QA
+    - 性能与兼容性 QA
+    - 本地化与合规 QA
+  validations:
+    required: true
+- type: checkboxes
+  id: acknowledgement
+  attributes:
+    label: 提交前确认
+    options:
+    - label: 我了解申请会公开显示我的 GitHub 账号和岗位，仓库所有者同意后才能收到邀请。
+      required: true
